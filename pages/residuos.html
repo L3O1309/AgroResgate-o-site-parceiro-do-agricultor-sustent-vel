@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Selecionar resíduos | Agro Resgate</title>
+  <meta name="description" content="Selecione os resíduos orgânicos da propriedade rural.">
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body data-page="residuos">
+  <header class="step-header">
+    <div class="step-inner">
+      <a class="back-link" href="../index.html">← Voltar</a>
+      <a class="brand compact" href="../index.html"><span class="brand-icon" aria-hidden="true">AR</span><span>Agro<span>Resgate</span></span></a>
+      <div class="progress" aria-label="Etapa 1 de 4"><span class="done"></span><span class="active"></span><span></span><span></span><span></span></div>
+    </div>
+  </header>
+  <main class="step-page">
+    <section class="section-heading page-title">
+      <span class="section-label">Etapa 1 de 4</span>
+      <h1>Quais resíduos existem na sua propriedade?</h1>
+      <p>Selecione todos os tipos de resíduos gerados na sua fazenda. Você pode marcar múltiplos itens.</p>
+    </section>
+    <section class="selection-summary" id="selectionSummary" aria-live="polite" hidden></section>
+    <section class="residue-grid" id="residueGrid" aria-label="Tipos de resíduos orgânicos"></section>
+    <div class="center"><button class="button dark" id="viewPossibilities" type="button" disabled>Ver possibilidades</button></div>
+  </main>
+  <script src="../js/script.js"></script>
+</body>
+</html>
